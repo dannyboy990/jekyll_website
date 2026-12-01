@@ -3,8 +3,8 @@ layout: about
 title: About
 permalink: /
 subtitle:
-description: "Daniel Nathan — Assistant Professor of Finance at The Hong Kong Polytechnic University. Research: capital flows, exchange rates, and monetary policy transmission."
-keywords: ["Daniel Nathan", "finance", "PolyU", "capital flows", "exchange rates", "monetary policy", "convenience yields", "FX", "macro-finance"]
+description: "Daniel Nathan — Assistant Professor of Finance at The Hong Kong Polytechnic University. Research: empirical asset pricing and international finance, with a focus on how institutional frictions, settlement mechanics, and capital flows shape returns in equity and currency markets."
+keywords: ["Daniel Nathan", "finance", "PolyU", "asset pricing", "international finance", "market microstructure", "capital flows", "exchange rates", "institutional frictions"]
 profile:
   align: right
   image: prof_pic.jpg
@@ -36,7 +36,7 @@ I am an Assistant Professor of Finance at **The Hong Kong Polytechnic University
 
 Previously, I was a Senior Research Economist in the **Monetary Department at the Bank of Israel** (2007–2025) and a Visiting Scholar at **The Wharton School** (2022–2024) sponsored by Itay Goldstein. I completed my PhD in Finance at **Tel-Aviv University** in 2022. I am affiliated with the Bank of Israel where I am a **Research Fellow** and I am a member of the **Macro Finance Society**.
 
-My work has appeared in leading journals, including **Management Science**, **Journal of International Economics**, and **Review of Asset Pricing Studies**.
+My work is published or forthcoming in the **Journal of Financial Economics**, **Management Science**, the **Journal of International Economics**, and the **Review of Asset Pricing Studies**.
 
 ---
 
