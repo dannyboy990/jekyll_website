@@ -36,7 +36,7 @@ I am an Assistant Professor of Finance at **The Hong Kong Polytechnic University
 
 Previously, I was a Senior Research Economist in the **Monetary Department at the Bank of Israel** (2007–2025) and a Visiting Scholar at **The Wharton School** (2022–2024) sponsored by Itay Goldstein. I completed my PhD in Finance at **Tel-Aviv University** in 2022. I am affiliated with the Bank of Israel where I am a **Research Fellow** and I am a member of the **Macro Finance Society**.
 
-My work is published or forthcoming in the **Journal of Financial Economics**, **Management Science**, the **Journal of International Economics**, and the **Review of Asset Pricing Studies**.
+My work is published or forthcoming in the **Journal of Financial Economics**, **Management Science**, the **Journal of Money, Credit and Banking**, the **Journal of International Economics**, and the **Review of Asset Pricing Studies**.
 
 ---
 
